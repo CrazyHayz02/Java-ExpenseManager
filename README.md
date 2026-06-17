@@ -7,8 +7,8 @@ A clean, modular, command-line expense tracking application built using **Java**
 - **Add New Expenses:** Easily record transactions with an amount, category, description, and date.
 - **Data Persistence:** Expenses are automatically saved to and loaded from a flat text file (`expenses.txt`), ensuring your financial data isn't lost when the application closes.
 - **Robust Input Validation:** Prevents application crashes by ensuring amounts are positive, fields are properly filled, and dates follow the required structure.
-- **Custom Exception Handling:** Utilizes specific custom exceptions (e.g., `InsufficientFundsException`, `InvalidTransactionException`) to handle edge cases cleanly without disrupting user experience.
-- **Financial Breakdown:** Generate category-wise summaries and view your overall spending history.
+- **Custom Exception Handling:** Utilises specific custom exceptions (e.g., `InsufficientFundsException`, `InvalidTransactionException`) to handle edge cases cleanly without disrupting user experience.
+- **Financial Breakdown:** Generate summaries and view your overall spending history.
 
 
 ## 🛠 Tech Stack
@@ -74,6 +74,8 @@ The application saves records using a structured delimiter format inside `expens
 
 ## 🔮 Future Enhancements
 
+- Add Custom Exceptions
+- Generate category-wise summaries
 - Add monthly and yearly budget threshold alerts.
 - Implement sorting filters by date and cost hierarchy.
 - Export transaction reports to `.csv` or `.json` formats.
