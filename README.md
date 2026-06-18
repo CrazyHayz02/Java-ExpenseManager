@@ -1,6 +1,6 @@
 # Java Expense Manager
 
-A clean, modular, command-line expense tracking application built using **Java**. This project demonstrates solid Object-Oriented Programming (OOP) design, strong input validation, robust custom exception handling, and persistent data storage using Java File I/O.
+A clean, modular, command-line expense tracking application built using **Java**. This project demonstrates solid Object-Oriented Programming (OOP) design, strong input validation, robust exception handling, and persistent data storage using Java File I/O.
 
 ## 🚀 Features
 
